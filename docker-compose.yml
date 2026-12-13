@@ -1,0 +1,11 @@
+services:
+  kali-lab:
+    build: .
+    container_name: broken-hashes-kali
+    # Isolamento total de rede em tempo de execução (conformidade com o laboratório offline)
+    network_mode: "none"
+    volumes:
+      - ./lab:/lab
+    working_dir: /lab
+    stdin_open: true
+    tty: true
