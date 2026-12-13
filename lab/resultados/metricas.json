@@ -1,0 +1,107 @@
+{
+  "velocidades_hs": {
+    "MD5 (sem salt)": 92339000.0,
+    "SHA-1 (sem salt)": 68431000.0,
+    "SHA-512 crypt ($6$, salt)": 10638.0,
+    "bcrypt ($2b$, custo 10)": 126.64353200452169,
+    "bcrypt ($2b$, custo 14)": 8.025874126036722
+  },
+  "ataques": [
+    {
+      "algoritmo": "MD5",
+      "salt_custo": "Não / N/A",
+      "tecnica": "Dicionário (rockyou.txt)",
+      "hs": 92339000.0,
+      "comando": "john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt --pot=/lab/resultados/temp.pot /lab/dados/hashes_md5.txt",
+      "tempo_s": 0.6,
+      "quebradas": [
+        "alice:dragon",
+        "bruno:123456",
+        "carla:Senha123"
+      ],
+      "total_quebradas": 3,
+      "stdout_tail": "Senha123\u001b[0m         (carla\u001b[0m)     \n\nUsing default input encoding: UTF-8\nWarning: no OpenMP support for this hash type, consider --fork=8\nPress Ctrl-C to abort, or send SIGUSR1 to john process for status\n3g 0:00:00:00 DONE (2026-12-13 15:56) 5.660g/s 27062Kp/s 27062Kc/s 74144KC/s  fuckyooh21..\u0004*\u00037¡Vamos!\u0003\nUse the \"--show --format=Raw-MD5\" options to display all of the cracked passwords reliably\nSession completed"
+    },
+    {
+      "algoritmo": "SHA-1",
+      "salt_custo": "Não / N/A",
+      "tecnica": "Dicionário (rockyou.txt)",
+      "hs": 68431000.0,
+      "comando": "john --format=raw-sha1 --wordlist=/usr/share/wordlists/rockyou.txt --pot=/lab/resultados/temp.pot /lab/dados/hashes_sha1.txt",
+      "tempo_s": 0.71,
+      "quebradas": [
+        "alice:dragon",
+        "bruno:123456",
+        "carla:Senha123"
+      ],
+      "total_quebradas": 3,
+      "stdout_tail": "Senha123\u001b[0m         (carla\u001b[0m)     \n\nUsing default input encoding: UTF-8\nWarning: no OpenMP support for this hash type, consider --fork=8\nPress Ctrl-C to abort, or send SIGUSR1 to john process for status\n3g 0:00:00:00 DONE (2026-12-13 15:56) 4.688g/s 22411Kp/s 22411Kc/s 61398KC/s  fuckyooh21..\u0004*\u00037¡Vamos!\u0003\nUse the \"--show --format=Raw-SHA1\" options to display all of the cracked passwords reliably\nSession completed"
+    },
+    {
+      "algoritmo": "SHA-512 ($6$)",
+      "salt_custo": "Sim / 5.000 rounds",
+      "tecnica": "Dicionário (top 2.000 rockyou, limite 15s)",
+      "hs": 10638.0,
+      "comando": "john --format=sha512crypt --wordlist=/lab/dados/rockyou_top2000.txt --pot=/lab/resultados/temp.pot --max-run-time=15 /lab/dados/hashes_unshadow.txt",
+      "tempo_s": 1.862,
+      "quebradas": [
+        "alice:dragon:1001:1001:Comum de dicionário (rockyou):/home/alice:/bin/bash",
+        "bruno:123456:1002:1002:Muito comum / numérica simples:/home/bruno:/bin/bash"
+      ],
+      "total_quebradas": 2,
+      "stdout_tail": "123456\u001b[0m           (bruno\u001b[0m)     \n\nUsing default input encoding: UTF-8\nWill run 8 OpenMP threads\nPress Ctrl-C to abort, or send SIGUSR1 to john process for status\n2g 0:00:00:01 DONE (2026-12-13 15:56) 1.980g/s 1980p/s 9900c/s 9900C/s 123456..fuckit\nUse the \"--show\" option to display all of the cracked passwords reliably\nSession completed"
+    },
+    {
+      "algoritmo": "bcrypt ($2b$)",
+      "salt_custo": "Sim / custo 10 (2^10)",
+      "tecnica": "Dicionário (top 500 rockyou, limite 15s)",
+      "hs": 126.64353200452169,
+      "comando": "john --format=bcrypt --wordlist=/lab/dados/rockyou_top500.txt --pot=/lab/resultados/temp.pot --max-run-time=15 /lab/dados/hashes_bcrypt_10.txt",
+      "tempo_s": 11.876,
+      "quebradas": [
+        "alice:dragon",
+        "bruno:123456"
+      ],
+      "total_quebradas": 2,
+      "stdout_tail": "dragon\u001b[0m           (alice\u001b[0m)     \n\nUsing default input encoding: UTF-8\nWill run 8 OpenMP threads\nPress Ctrl-C to abort, or send SIGUSR1 to john process for status\n2g 0:00:00:11 DONE (2026-12-13 15:57) 0.1706g/s 42.66p/s 146.4c/s 146.4C/s 12345678910..xavier\nUse the \"--show\" option to display all of the cracked passwords reliably\nSession completed"
+    },
+    {
+      "algoritmo": "bcrypt ($2b$)",
+      "salt_custo": "Sim / custo 14 (2^14)",
+      "tecnica": "Dicionário (top 500 rockyou, limite 15s)",
+      "hs": 8.025874126036722,
+      "comando": "john --format=bcrypt --wordlist=/lab/dados/rockyou_top500.txt --pot=/lab/resultados/temp.pot --max-run-time=15 /lab/dados/hashes_bcrypt_14.txt",
+      "tempo_s": 21.501,
+      "quebradas": [],
+      "total_quebradas": 0,
+      "stdout_tail": "Note: Passwords longer than 24 [worst case UTF-8] to 72 [ASCII] truncated (property of the hash)\n\nUsing default input encoding: UTF-8\nWill run 8 OpenMP threads\nPress Ctrl-C to abort, or send SIGUSR1 to john process for status\nWait...\n0g 0:00:00:21 14.48% (ETA: 15:59:30) 0g/s 0p/s 10.15c/s 10.15C/s 123456..666666\nSession stopped (max run-time reached)"
+    },
+    {
+      "algoritmo": "SHA-1",
+      "salt_custo": "Não / N/A",
+      "tecnica": "Regras (base_regras.txt + Jumbo)",
+      "hs": 68431000.0,
+      "comando": "john --format=raw-sha1 --wordlist=/lab/dados/base_regras.txt --pot=/lab/resultados/temp.pot --rules=Jumbo /lab/dados/hashes_sha1.txt",
+      "tempo_s": 0.14,
+      "quebradas": [
+        "carla:Senha123",
+        "diego:Ifpe26"
+      ],
+      "total_quebradas": 2,
+      "stdout_tail": "\nUsing default input encoding: UTF-8\nWarning: no OpenMP support for this hash type, consider --fork=8\nPress Ctrl-C to abort, or send SIGUSR1 to john process for status\nEnabling duplicate candidate password suppressor using 256 MiB\n2g 0:00:00:00 DONE (2026-12-13 15:57) 28.57g/s 554357p/s 554357c/s 1780KC/s fell..seguran©a\nUse the \"--show --format=Raw-SHA1\" options to display all of the cracked passwords reliably\nSession completed"
+    },
+    {
+      "algoritmo": "MD5 (PIN 6 dígitos)",
+      "salt_custo": "Não / N/A",
+      "tecnica": "Força Bruta / Máscara (?d?d?d?d?d?d)",
+      "hs": 92339000.0,
+      "comando": "hashcat -m 0 -a 3 /lab/dados/hash_pin_md5.txt ?d?d?d?d?d?d --potfile-disable --force --quiet --outfile /lab/resultados/hashcat_pin_out.txt",
+      "tempo_s": 3.723,
+      "quebradas": [
+        "6906b6b2f1e293c446d9ede65de5e306:482915\n6906b6b2f1e293c446d9ede65de5e306:482915"
+      ],
+      "total_quebradas": 1,
+      "stdout_tail": ""
+    }
+  ]
+}

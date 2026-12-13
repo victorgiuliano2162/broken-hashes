@@ -1,0 +1,35 @@
+--File '/lab/dados/hashes_vazados.txt'--
+Analyzing '8621ffdbc5698829397d97767ac13db3'
+[+] MD2 
+[+] MD5 
+[+] MD4 
+[+] Double MD5 
+[+] LM 
+[+] RIPEMD-128 
+[+] Haval-128 
+[+] Tiger-128 
+[+] Skein-256(128) 
+[+] Skein-512(128) 
+[+] Lotus Notes/Domino 5 
+[+] Skype 
+[+] Snefru-128 
+[+] NTLM 
+[+] Domain Cached Credentials 
+[+] Domain Cached Credentials 2 
+[+] DNSSEC(NSEC3) 
+[+] RAdmin v2.x 
+Analyzing '7c4a8d09ca3762af61e59520943dc26494f8941b'
+[+] SHA-1 
+[+] Double SHA-1 
+[+] RIPEMD-160 
+[+] Haval-160 
+[+] Tiger-160 
+[+] HAS-160 
+[+] LinkedIn 
+[+] Skein-256(160) 
+[+] Skein-512(160) 
+Analyzing '$6$YbN9sXPuKSeMuZ2l$g.ZO.GbX9NsKIwI2NY3z1k9deTi2YYcNtER5mDRwfZ9xtvTXH27TqPgaRJMLEbTWgoWt.ntCuTZIyvPHQl8FQ1'
+[+] SHA-512 Crypt 
+Analyzing '$2b$10$/aUwo9kYjcp81BmGgX3aWuNJl/PyiGa7FdtJR5ozNG4eUOt/u8iwq'
+[+] Unknown hash
+--End of file '/lab/dados/hashes_vazados.txt'--
