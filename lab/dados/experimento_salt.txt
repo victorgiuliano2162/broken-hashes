@@ -1,0 +1,16 @@
+=== EXPERIMENTO DO SALT (Mesma senha: 'segredo2026') ===
+
+1. MD5 sem salt (determinístico — VULNERÁVEL a Rainbow Tables e detecção de senhas iguais):
+   Usuário A: acb111c15c8acede98ca64780f0890c5
+   Usuário B: acb111c15c8acede98ca64780f0890c5
+   Iguais?    SIM (risco crítico!)
+
+2. SHA-512 crypt ($6$) com salt aleatório (/etc/shadow):
+   Usuário A: $6$ZU6VO.3WKYywR16o$yhHi9ZMu5Zd9iKmQlfRsAfdYcp42/D67t19IgXGJ4vJuEGdwX4nP8cM9ymHRPnL/Y18VHazNAkxmi9Tp3BQsh.
+   Usuário B: $6$0h1N1QqlyI.qJiT4$bWKR/gyor0a2Mt/0Jpv/82a462tud9SqeMqIzX1Dz6E.kJGRupK1yD/tQkDV60RaPw7NZnFIDCerEg4mMmSkh1
+   Iguais?    NÃO (cada hash tem salt único)
+
+3. bcrypt ($2b$, custo 10) com salt aleatório:
+   Usuário A: $2b$10$GA4PTgdFLr8rppxXluX0g.tM8w2BoZR.GHQ8SeEeRVjaN1CBAZEhi
+   Usuário B: $2b$10$fmY/Hhs0/OqGYEEdqMNjAOxziEKSKc89ljurvgM2gpAgoi4by5xDy
+   Iguais?    NÃO (cada hash tem salt único)

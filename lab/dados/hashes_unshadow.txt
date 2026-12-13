@@ -1,0 +1,5 @@
+alice:$6$KSEX9VCL2Z.NmdP0$ONsROdcbe9ki.kFMOvg4t5FnW2Jje4vVcWYrg6MZELyx/yNjsB5VKN6fU70SInZdykMKjhn4anD4p4mJsojkl1:1001:1001:Comum de dicionário (rockyou):/home/alice:/bin/bash
+bruno:$6$zAUlFWvPr.FO5Bto$dxB35uWpRMDshn5jvfv2dSBMZnKHM0zTgds4FWLGrfBV.6tB7ACpeF/YCcvsqfEZGPMTMTmtozEwWyP/f5iJU.:1002:1002:Muito comum / numérica simples:/home/bruno:/bin/bash
+carla:$6$YbN9sXPuKSeMuZ2l$g.ZO.GbX9NsKIwI2NY3z1k9deTi2YYcNtER5mDRwfZ9xtvTXH27TqPgaRJMLEbTWgoWt.ntCuTZIyvPHQl8FQ1:1003:1003:Variação previsível (palavra + dígitos):/home/carla:/bin/bash
+diego:$6$0VkS6dgfnrlCTcIp$ymLxq5jaj/7vRM2OcgIPY1hjEB01S7xpODtUQguMsWFjTchEWMQjmnPfqURA4KFQjz2fNSWNoogxnB7DqVqo81:1004:1004:Padrão estruturado (?u?l?l?l?d?d):/home/diego:/bin/bash
+elena:$6$tYCbh.c/YNFqdtzw$UsKzIUDMZLslsqe1uoGvr5lBL3RobjDODbN85Pzyv.kftYEVg/HN3B7qH38BivzIRqNITr0Vu0luSn9g6PK/b0:1005:1005:Forte aleatória (18 caracteres):/home/elena:/bin/bash

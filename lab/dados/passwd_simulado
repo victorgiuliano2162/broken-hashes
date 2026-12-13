@@ -1,0 +1,5 @@
+alice:x:1001:1001:Comum de dicionário (rockyou):/home/alice:/bin/bash
+bruno:x:1002:1002:Muito comum / numérica simples:/home/bruno:/bin/bash
+carla:x:1003:1003:Variação previsível (palavra + dígitos):/home/carla:/bin/bash
+diego:x:1004:1004:Padrão estruturado (?u?l?l?l?d?d):/home/diego:/bin/bash
+elena:x:1005:1005:Forte aleatória (18 caracteres):/home/elena:/bin/bash

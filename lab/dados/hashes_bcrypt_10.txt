@@ -1,0 +1,5 @@
+alice:$2b$10$/aUwo9kYjcp81BmGgX3aWuNJl/PyiGa7FdtJR5ozNG4eUOt/u8iwq
+bruno:$2b$10$Bo49v88M35JPQ2AgSyiwG.s0W5.oW3bF/rSKn2NdoG9GbwzBCluGS
+carla:$2b$10$DWleK1IT7e5c1V0YdZuVJuhEYHyyZfrkVSMqfj1a9aooKEQVUxrgW
+diego:$2b$10$ZQ7aswQn1zpusSbpt6KA0.j4UNr1sBnSod2.p4IT/C3RP4aGoLB8.
+elena:$2b$10$U5nlZb.4V8Aw3M1NlrAt9ub8t2MOuEAoX/mcpEjtLipBQI1XjI6TW
